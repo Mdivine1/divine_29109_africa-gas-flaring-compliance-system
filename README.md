@@ -1,10 +1,13 @@
 
-# divine_29109_africa-gas-flaring-compliance-system
-Oracle PL/SQL system for monitoring gas flaring and detecting non-compliant operators in Africa.
-Africa Gas Flaring Compliance System
-
-Student Name: Divine Mahoro
+PL/SQL Oracle Database Capstone Project
+Course: INSY 8311 – Database Development with PL/SQL
+Student: MAHORO Divine
 Student ID: 29109
+Group: D,Thursday
+Institution: Adventist University of Central Africa (AUCA)
+Academic Year: 2026-2027 | Semester I
+
+Africa Gas Flaring Compliance System
 
 An Oracle PL/SQL database that compares satellite and operator-reported gas flaring volumes in Africa, estimates CO2 emissions and lost revenue, and flags non-compliant operators.
 
@@ -40,16 +43,6 @@ Planned Tables
 COUNTRY, OIL_FIELD, OPERATOR, FLARE_SITE, SATELLITE_VOLUME, REPORTED_VOLUME, EMISSION_FACTOR, GAS_PRICE, FLARING_PERMIT, PENALTY_RULE, VIOLATION and AUDIT_LOG.
 
 Primary and foreign keys, check constraints and indexes keep the data consistent.
-
-Planned PL/SQL Features
-Packages and procedures: data loading and cleaning, volume reconciliation and violation processing.
-Functions: CO2 emissions, lost revenue and compliance-score calculations.
-Triggers: permit validation, violation creation and audit logging of changes.
-Cursors, exception handling and analytic functions: batch processing, error control and trend detection with LAG and RANK.
-Materialized views: summaries of flaring and violations by country, field and operator.
-Keywords
-
-Gas Flaring, Emissions Compliance, Energy Waste Monitoring
 
 References
 
