@@ -1,0 +1,15 @@
+CREATE OR REPLACE FUNCTION fn_validate_permit(
+  p_flare_code IN FLARE_SITE.flare_code%TYPE,
+  p_year IN NUMBER
+) RETURN VARCHAR2 IS
+  v_count NUMBER;
+BEGIN
+  SELECT COUNT(*) INTO v_count FROM FLARING_PERMIT
+  WHERE flare_code=p_flare_code AND status='ACTIVE'
+  AND EXTRACT(YEAR FROM valid_from) <= p_year
+  AND EXTRACT(YEAR FROM valid_to) >= p_year;
+  IF v_count > 0 THEN RETURN 'VALID'; ELSE RETURN 'NO_PERMIT'; END IF;
+EXCEPTION WHEN OTHERS THEN RETURN 'ERROR';
+END;
+/
+SHOW ERRORS;
