@@ -49,5 +49,3 @@ Pipeline: [docs/pipeline/data_pipeline.png](docs/pipeline/data_pipeline.png)
 ## References
 World Bank. (2025). *2025 Global Gas Flaring Tracker Report*. Global Flaring and Methane Reduction Partnership. https://www.worldbank.org/en/programs/gasflaringreduction/publication/2025-global-gas-flaring-tracker-report
 World Bank. (2025). *Global gas flaring data 2012-2025*. https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data
-
-
